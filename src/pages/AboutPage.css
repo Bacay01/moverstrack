@@ -1,0 +1,84 @@
+.page { min-height: 100vh; background: var(--bg); }
+
+.page-hero {
+  background: linear-gradient(rgba(26,26,26,0.88), rgba(26,26,26,0.88)),
+    url('https://thumbs.dreamstime.com/b/business-logistics-cargo-transportation-storage-equipm-equipment-containers-shipping-traffic-road-yellow-line-73168899.jpg?w=992') center/cover no-repeat;
+  padding: 8rem 2rem 5rem; text-align: center;
+}
+.page-hero-inner { max-width: 680px; margin: 0 auto; }
+.page-eyebrow {
+  font-size: 0.75rem; font-weight: 700; color: rgba(255,255,255,0.08);
+  text-transform: uppercase; letter-spacing: 0.12em;
+  background: rgba(255,102,0,0.15); display: inline-block;
+  padding: 6px 14px; border-radius: 20px; margin-bottom: 1rem;
+}
+.page-title { font-size: 2.75rem; font-weight: 900; color: #fff; letter-spacing: -0.03em; margin-bottom: 1rem; }
+.page-subtitle { font-size: 1rem; color: rgba(255,255,255,0.8); line-height: 1.7; }
+
+.content-section { padding: 5rem 2rem; background: var(--bg); }
+.bg-gray { background: var(--bg-secondary); }
+.content-inner { max-width: 1100px; margin: 0 auto; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+.section-eyebrow { font-size: 0.75rem; font-weight: 700; color: rgba(255,255,255,0.08); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 0.75rem; }
+.section-title-sm { font-size: 1.75rem; font-weight: 900; color: var(--text-primary); letter-spacing: -0.02em; margin-bottom: 1rem; }
+.section-body { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1rem; }
+
+.story-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.stat-card { background: #1a1a1a; border-radius: 16px; padding: 1.5rem; text-align: center; }
+.stat-num { font-size: 2rem; font-weight: 900; color: rgba(255,255,255,0.08); }
+.stat-label { font-size: 0.8rem; color: #aaa; margin-top: 4px; }
+
+.section-header-center { text-align: center; margin-bottom: 3rem; }
+.values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.value-card {
+  background: var(--card-bg); border-radius: 16px; padding: 2rem 1.5rem;
+  text-align: center; border: 1px solid var(--border);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.value-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); transform: translateY(-4px); }
+.value-icon { font-size: 2rem; margin-bottom: 1rem; }
+.value-title { font-size: 1rem; font-weight: 800; color: var(--text-primary); margin-bottom: 8px; }
+.value-desc { font-size: 0.875rem; color: var(--text-secondary); line-height: 1.7; }
+
+.cta-section { background: #3D1469; padding: 5rem 2rem; text-align: center; }
+.cta-inner { max-width: 600px; margin: 0 auto; }
+.cta-title { font-size: 2rem; font-weight: 900; color: #fff; margin-bottom: 0.75rem; letter-spacing: -0.02em; }
+.cta-desc { font-size: 1rem; color: rgba(255,255,255,0.8); margin-bottom: 2rem; }
+.cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.cta-btn-primary {
+  padding: 0.875rem 2rem; background: #fff; color: #3D1469;
+  border-radius: 10px; font-size: 0.95rem; font-weight: 700;
+  text-decoration: none; transition: opacity 0.2s;
+}
+.cta-btn-primary:hover { opacity: 0.9; }
+.cta-btn-outline {
+  padding: 0.875rem 2rem; background: transparent; color: #fff;
+  border: 2px solid rgba(255,255,255,0.5); border-radius: 10px;
+  font-size: 0.95rem; font-weight: 700; text-decoration: none;
+  transition: border-color 0.2s;
+}
+.cta-btn-outline:hover { border-color: #fff; }
+
+.footer { background: #3D1469; padding: 4rem 2rem 2rem; }
+.footer-inner { max-width: 1100px; margin: 0 auto; }
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+.footer-brand-name { font-size: 1.2rem; font-weight: 800; color: rgba(255,255,255,0.08); margin-bottom: 0.75rem; }
+.footer-brand-name span { color: rgba(255,255,255,0.08); }
+.footer-brand-desc { font-size: 0.875rem; color: #c9b8e0; line-height: 1.7; max-width: 280px; margin-bottom: 8px; }
+.footer-phone { font-size: 0.875rem; color: #c9b8e0; }
+.footer-email { font-size: 0.875rem; color: #c9b8e0; margin-top: 4px; }
+.footer-col-title { font-size: 0.8rem; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; }
+.footer-col a { display: block; font-size: 0.875rem; color: #c9b8e0; text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
+.footer-col a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem; display: flex; justify-content: space-between; }
+.footer-copy { font-size: 0.8rem; color: #c9b8e0; }
+.footer-copy span { color: rgba(255,255,255,0.08); font-weight: 700; }
+
+@media (max-width: 768px) {
+  .page-title { font-size: 2rem; }
+  .two-col { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { flex-direction: column; gap: 8px; }
+}
