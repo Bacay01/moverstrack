@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar'
 import './AboutPage.css'
 
 // TODO: replace with the real mailbox once the MoversTrack domain/email is set up
-const CONTACT_EMAIL = 'contact@moverstrack.example'
+const CONTACT_EMAIL = 'contact@moverstrack.com'
 
 export default function AboutPage({ lang, setLang, darkMode, setDarkMode }) {
   return (

@@ -13,7 +13,7 @@ import airImg from '../assets/imgi_28_air-freight-1024x683.jpg'
 import warehouseImg from '../assets/imgi_29_e-commerce-warehousing-1024x320.jpg'
 
 // TODO: replace with the real mailbox once the MoversTrack domain/email is set up
-const CONTACT_EMAIL = 'contact@moverstrack.example'
+const CONTACT_EMAIL = 'contact@moverstrack.com'
 
 delete L.Icon.Default.prototype._getIconUrl
 L.Icon.Default.mergeOptions({

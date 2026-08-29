@@ -5,7 +5,7 @@ import BASE_URL from '../api'
 import './ContactPage.css'
 
 // TODO: replace with the real mailbox once the MoversTrack domain/email is set up
-const CONTACT_EMAIL = 'contact@moverstrack.example'
+const CONTACT_EMAIL = 'contact@moverstrack.com'
 
 export default function ContactPage({ lang, setLang, darkMode, setDarkMode }) {
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' })
